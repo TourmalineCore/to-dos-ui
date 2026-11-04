@@ -7,7 +7,7 @@ export function HomePage() {
         href="/to-dos"
         data-cy="to-dos-page-link"
       >
-        Go to ToDos!!!
+        Go to ToDos
       </a>
     </div>
   )

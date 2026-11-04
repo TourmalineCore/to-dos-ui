@@ -1,83 +1,33 @@
 {
   "editor.tabSize": 2,
+  "editor.insertSpaces": true,
   "editor.formatOnSave": true,
-  "editor.codeActionsOnSave": {
-    "source.fixAll.eslint": "explicit",
-  },
   "files.eol": "\n",
-  "workbench.editor.enablePreviewFromQuickOpen": false,
-  "editor.rename.enablePreview": false,
-  "typescript.tsdk": "node_modules/typescript/lib",
-  "presentation-mode.active": {
-    "commands": [
-      "workbench.action.closeSidebar"
-    ],
-    "editor.fontSize": 16,
-    "editor.matchBrackets": "never",
-    "editor.minimap.enabled": false,
-    "editor.scrollbar.verticalScrollbarSize": 0,
-    "workbench.activityBar.visible": false,
-    "workbench.statusBar.visible": false,
-    "workbench.colorTheme": "GitHub Dark Default",
-    "workbench.colorCustomizations": {
-      "[GitHub Dark Default]": {
-        "activityBar.background": "#000",
-        "editor.background": "#000",
-        "editor.lineHighlightBackground": "#0000",
-        "editor.lineHighlightBorder": "#0000",
-        "editorWhitespace.foreground": "#59A5FC",
-        "panel.background": "#000",
-        "sideBar.background": "#000",
-        "terminal.background": "#000"
-      },
-      "[GitHub Light Default]": {
-        "activityBar.background": "#fff",
-        "editor.background": "#fff",
-        "editor.lineHighlightBackground": "#fff0",
-        "editor.lineHighlightBorder": "#fff0",
-        "editorWhitespace.foreground": "#1167D7",
-        "panel.background": "#fff",
-        "sideBar.background": "#fff",
-        "terminal.background": "#fff"
-      }
-    },
-    "window.zoomLevel": 2
-  },
-  "presentation-mode.configBackup": {
-    "editor.fontSize": "undefined",
-    "editor.matchBrackets": "undefined",
-    "editor.minimap.enabled": "undefined",
-    "editor.scrollbar.verticalScrollbarSize": "undefined",
-    "workbench.activityBar.visible": "undefined",
-    "workbench.statusBar.visible": "undefined",
-    "workbench.colorTheme": "undefined",
-    "workbench.colorCustomizations": "undefined",
-    "window.zoomLevel": "undefined"
-  },
+  // --- Presentation Style Settings ---
+  "workbench.colorTheme": "Default High Contrast",
+  "editor.fontSize": 14,
+  "window.zoomLevel": 3,
   "editor.scrollbar.verticalScrollbarSize": 0,
+  "editor.minimap.enabled": false,
+  "editor.matchBrackets": "never",
   "workbench.statusBar.visible": false,
-  "workbench.colorTheme": "GitHub Dark Default",
-  "workbench.colorCustomizations": {
-    "[GitHub Dark Default]": {
-      "activityBar.background": "#000",
-      "editor.background": "#000",
-      "editor.lineHighlightBackground": "#0000",
-      "editor.lineHighlightBorder": "#0000",
-      "editorWhitespace.foreground": "#59A5FC",
-      "panel.background": "#000",
-      "sideBar.background": "#000",
-      "terminal.background": "#000"
-    },
-    "[GitHub Light Default]": {
-      "activityBar.background": "#fff",
-      "editor.background": "#fff",
-      "editor.lineHighlightBackground": "#fff0",
-      "editor.lineHighlightBorder": "#fff0",
-      "editorWhitespace.foreground": "#1167D7",
-      "panel.background": "#fff",
-      "sideBar.background": "#fff",
-      "terminal.background": "#fff"
-    }
+  // --- Presentation Style Settings ---
+  // It looks nice to install extensions inside of our Dev Container instead of your global
+  // Thus, by default we try to use workspace kind if it is supported and ui for the other extensions
+  // Read more about extension kind:
+  // - https://code.visualstudio.com/docs/devcontainers/containers#_advanced-forcing-an-extension-to-run-locally-or-remotely
+  // - https://code.visualstudio.com/api/advanced-topics/extension-host#preferred-extension-location
+  "remote.extensionKind": {
+    // Since it is a Web Extension (https://code.visualstudio.com/api/extension-guides/web-extensions) ui kind is going to work in GitHub Codespaces as well
+    "k--kato.intellij-idea-keybindings": [
+      "ui"
+    ],
+    // We can install it to our Dev Container
+    "ms-azuretools.vscode-containers": [
+      "workspace"
+    ],
+    "github.vscode-github-actions": [
+      "workspace"
+    ],
   },
-  "window.zoomLevel": 2
 }
