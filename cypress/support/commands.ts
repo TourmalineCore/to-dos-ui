@@ -17,7 +17,6 @@ Cypress.on(`uncaught:exception`, (err) => {
 
 Cypress.Screenshot.defaults({
   capture: `viewport`,
-  scale: false,
 })
 
 compareSnapshotCommand()
