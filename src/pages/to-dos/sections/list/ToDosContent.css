@@ -11,7 +11,7 @@
   padding: 10px 32px 12px;
 
   /* to uncomment during workshop */
-  /* padding: 10px 35px 12px 32px; */
+  padding: 10px 35px 12px 32px;
   margin-bottom: 57px;
   background-color: #016FFF;
   border: none;
@@ -19,7 +19,7 @@
   font-size: 16px;
   line-height: 100%;
   /* to uncomment during workshop */
-  /* letter-spacing: -0.01em; */
+  letter-spacing: -0.01em;
 }
 
 .to-dos-complete-button:disabled {
@@ -51,7 +51,7 @@
   font-weight: 500;
   line-height: 1;
   /* to uncomment during workshop */
-  /* letter-spacing: -0.01em; */
+  letter-spacing: -0.01em;
   cursor: pointer;
 }
 
@@ -64,7 +64,7 @@
   height: 24px;
   border: 2px solid #B8BFCC;
   /* to uncomment during workshop */
-  /* border-radius: 3.6px; */
+  border-radius: 3.6px;
   background-color: #000;
   transform: translateY(-50%);
 }
