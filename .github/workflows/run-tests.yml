@@ -19,7 +19,7 @@ jobs:
         uses: cypress-io/github-action@v6
         with:
           component: true
-          browser: chrome
+          browser: electron
   
   # this is needed to wait for the new docker image to be build and published to the registry
   # so that we can use the image to run ui of the needed commit related version as part of local-env
@@ -65,5 +65,5 @@ jobs:
         uses: cypress-io/github-action@v6
         with:
           wait-on: "http://localhost:30080" 
-          browser: chrome
+          browser: electron
           config-file: cypress.config.local-env.ts
