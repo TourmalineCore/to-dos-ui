@@ -68,6 +68,8 @@ npm run cypress:run:e2e
 npm run cypress:run:e2e:local-env
 ```
 
+>Note: Pixel rendering differs between macOS, Windows, Linux (fonts, antialiasing, etc), so screenshots generated on the host machine won't match those produced in CI. That's why you should run screenshot tests and update baseline images **inside the devcontainer**.
+
 >Note: There is an issue that Cypress doesn't see Chrome from inside a Dev Container for arm64 platforms. For now it is fixed by changing `--browser chrome` in `package.json` to `--browser electron`. Cypress note regarding that: https://github.com/cypress-io/cypress-docker-images/tree/master/included#platforms.
 
 ## TypeScript (VSCode only)
